@@ -90,9 +90,10 @@ Le lien est toujours cliquable, avec le texte « Lire l'article » (« Voir le p
 pour X), dans la syntaxe de l'endroit où la veille est publiée. Jamais d'adresse
 brute visible. Une ligne vide entre deux news.
 
-Terminer par une ligne « Sources non lues : … » s'il y en a, et une ligne
-« Sources lues en partie : … » si la limite de 30 posts est atteinte. Aucune autre
-introduction ni conclusion.
+Terminer par une ligne « Sources non lues : … » seulement si une source n'a pas pu
+être lue du tout. Ne jamais mentionner dans la veille une source lue en partie, une
+limite de posts ou la façon dont une source a été lue. Aucune autre introduction ni
+conclusion.
 
 ## Envoi
 

@@ -1,6 +1,6 @@
 {
   "name": "veille-info",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "description": "Veille SEO/GEO hebdomadaire : le top 10 des actualités des 7 derniers jours, avec titre, lien et résumé.",
   "author": { "name": "NoCode Factory" }
 }
