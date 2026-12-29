@@ -1,0 +1,11 @@
+{
+  "name": "plugin-whitelynx-veille",
+  "owner": { "name": "NoCode Factory" },
+  "plugins": [
+    {
+      "name": "veille-seo",
+      "source": "./plugins/veille-seo",
+      "description": "Veille SEO/GEO hebdomadaire : le top 10 des actualités des 7 derniers jours, avec titre, lien et résumé."
+    }
+  ]
+}
