@@ -1,5 +1,5 @@
 ---
-name: veille
+name: veille-info
 description: Produit la veille SEO/GEO de la semaine, un top 10 des actualités des 7 derniers jours avec titre, lien et résumé, à partir d'une liste de sources. Utiliser pour « fais ma veille », « la veille de la semaine », « quoi de neuf en SEO », et dans la tâche planifiée du lundi.
 ---
 
