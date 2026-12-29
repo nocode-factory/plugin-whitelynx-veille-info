@@ -59,7 +59,7 @@ la fin du texte.
   pas de sensationnel.
 - Fait non confirmé : le titre le montre (« semble », « des SEO signalent »).
 
-**Texte** : deux phrases courtes, 40 mots au plus.
+**Texte** : deux phrases courtes, trois si nécessaire, 50 mots au plus.
 
 - Première phrase : l'essentiel que le titre ne dit pas.
 - Seconde phrase : ce que ça change pour un consultant SEO, ou quoi faire.
@@ -83,7 +83,7 @@ trouve.
     Veille SEO/GEO, du JJ au JJ mois
 
     **1. Titre**
-    Texte en deux phrases.
+    Texte court
     [Lire l'article](adresse)
 
 Le lien est toujours cliquable, avec le texte « Lire l'article » (« Voir le post »
